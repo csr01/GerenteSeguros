@@ -35,13 +35,16 @@ public class ListarPropostasUseCase : IListarPropostasUseCase
     {
         var proposta = await _repository.BuscarPorIdAsync(id);
 
-        return new PropostaDto
-        {
-            Id = proposta.Id,
-            Cliente = proposta.Cliente,
-            Produto = proposta.Produto,
-            Status = proposta.Status,
-            DataCriacao = proposta.DataCriacao,
-        };
+        if(proposta is not null)
+            return new PropostaDto
+            {
+                Id = proposta.Id,
+                Cliente = proposta.Cliente,
+                Produto = proposta.Produto,
+                Status = proposta.Status,
+                DataCriacao = proposta.DataCriacao,
+            };
+
+        return null;
     }
 }

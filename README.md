@@ -7,7 +7,7 @@
 
 ## 1. Configuração do Banco de Dados
 
-1. Crie o banco de dados e as tabelas executando o script do arquivo: SQLQuery_1.sql
+1. Crie o banco de dados e as tabelas executando o script do arquivo: SQLQuery_1.sql que se encontra na psata SQL
 2. Ajuste a string de conexão em `ContratacaoService/appsettings.json` se necessário.
 
 ## 2. Executando PropostaService

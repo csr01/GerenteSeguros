@@ -3,6 +3,7 @@ using PropostaService.Domain.Entities;
 using PropostaService.Application.UseCases;
 using PropostaService.Infrastructure.Repositories;
 using PropostaService.Domain.Enums;
+using Shared.Dto;
 
 namespace Testes.PropostaServiceTestes
 {
@@ -12,7 +13,7 @@ namespace Testes.PropostaServiceTestes
         public async Task CriarAsync_DeveCriarPropostaComStatusEmAnaliseEDataCriacao()
         {
             // Arrange
-            var proposta = new Proposta
+            var proposta = new PropostaDto
             {
                 Cliente = "Cliente Teste",
                 Produto = "Produto Teste"

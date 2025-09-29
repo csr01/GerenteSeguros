@@ -31,7 +31,7 @@ namespace Testes.PropostaServiceTestes
             var useCase = new ListarPropostasUseCase(repoMock.Object);
 
             // Act
-            var resultado = await useCase.ListarPaginadoAsync(1, 10);
+            var resultado = await useCase.ListarPaginadoAsync(1, 10, "12345678988");
 
             // Assert
             Assert.NotNull(resultado);
